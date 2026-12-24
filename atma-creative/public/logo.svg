@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60" fill="none">
+  <!-- Brand Icon -->
+  <g transform="translate(10, 8)">
+    <rect width="44" height="44" rx="10" fill="#C85A32" />
+    <path d="M14 34L22 14L30 34" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17 28H27" stroke="#FAF8F5" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="14" r="3.5" fill="#D48B38"/>
+  </g>
+  <!-- Brand Text -->
+  <text x="64" y="32" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="20" font-weight="700" fill="#1F2421" letter-spacing="-0.5">Atma<tspan fill="#C85A32">Creative</tspan></text>
+  <text x="65" y="46" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="9" font-weight="600" fill="#787F7D" letter-spacing="1.5">UI/UX &amp; IT CONSULTING</text>
+</svg>

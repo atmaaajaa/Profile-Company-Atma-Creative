@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none">
+  <circle cx="80" cy="80" r="80" fill="#FDF3E7"/>
+  <!-- Head & Hair (Male Frontend Engineer) -->
+  <circle cx="80" cy="74" r="30" fill="#FBD5B8"/>
+  <path d="M50 60C50 40 62 30 80 30C98 30 110 40 110 60C104 46 94 42 80 44C66 42 56 46 50 60Z" fill="#3D312A"/>
+  <!-- Eyes & Smile -->
+  <circle cx="70" cy="70" r="2.5" fill="#1E2220"/>
+  <circle cx="90" cy="70" r="2.5" fill="#1E2220"/>
+  <path d="M74 85C77 88 83 88 86 85" stroke="#9A5034" stroke-width="2" stroke-linecap="round"/>
+  <!-- Clothes -->
+  <path d="M36 148C36 122 56 102 80 102C104 102 124 122 124 148H36Z" fill="#C85A32"/>
+  <rect x="74" y="102" width="12" height="46" fill="#FDF3E7"/>
+</svg>

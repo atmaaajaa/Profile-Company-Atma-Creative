@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none">
+  <circle cx="80" cy="80" r="80" fill="#F3EDE3"/>
+  <!-- Head & Hair -->
+  <path d="M50 64C50 47 63 34 80 34C97 34 110 47 110 64V76C110 93 97 106 80 106C63 106 50 93 50 76V64Z" fill="#C85A32"/>
+  <circle cx="80" cy="72" r="30" fill="#FCE7D6"/>
+  <!-- Hair Top -->
+  <path d="M52 56C52 42 64 32 80 32C96 32 108 42 108 56C102 52 90 48 80 48C70 48 58 52 52 56Z" fill="#1E2220"/>
+  <!-- Glasses -->
+  <rect x="62" y="66" width="14" height="10" rx="3" fill="none" stroke="#1E2220" stroke-width="2"/>
+  <rect x="84" y="66" width="14" height="10" rx="3" fill="none" stroke="#1E2220" stroke-width="2"/>
+  <path d="M76 71H84" stroke="#1E2220" stroke-width="2"/>
+  <!-- Smile -->
+  <path d="M73 88C76 91 84 91 87 88" stroke="#A75D35" stroke-width="2" stroke-linecap="round"/>
+  <!-- Clothes -->
+  <path d="M36 148C36 122 56 102 80 102C104 102 124 122 124 148H36Z" fill="#1E2220"/>
+  <path d="M72 102L80 120L88 102" fill="#C85A32"/>
+</svg>

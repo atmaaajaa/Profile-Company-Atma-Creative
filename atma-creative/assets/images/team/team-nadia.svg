@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" fill="none">
+  <circle cx="80" cy="80" r="80" fill="#FBF0EB"/>
+  <!-- Head & Hair (Female Visual Designer) -->
+  <circle cx="80" cy="74" r="30" fill="#FCE7D6"/>
+  <path d="M48 68C48 38 60 28 80 28C100 28 112 38 112 68V88C112 92 104 96 100 90C98 75 98 70 98 70L80 66L62 70C62 70 62 75 60 90C56 96 48 92 48 88V68Z" fill="#78350F"/>
+  <!-- Cute Bun -->
+  <circle cx="80" cy="24" r="12" fill="#78350F"/>
+  <!-- Eyes & Smile -->
+  <circle cx="70" cy="72" r="2.5" fill="#1E2220"/>
+  <circle cx="90" cy="72" r="2.5" fill="#1E2220"/>
+  <path d="M74 85C77 88 83 88 86 85" stroke="#C85A32" stroke-width="2" stroke-linecap="round"/>
+  <!-- Clothes -->
+  <path d="M36 148C36 122 56 102 80 102C104 102 124 122 124 148H36Z" fill="#D48B38"/>
+  <circle cx="80" cy="112" r="3.5" fill="#FAF7F2"/>
+</svg>

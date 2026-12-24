@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" width="600" height="375" fill="none">
+  <rect width="600" height="375" fill="#1C211F"/>
+  <rect x="40" y="30" width="520" height="315" rx="12" fill="#252C29" stroke="#363E3A" stroke-width="2"/>
+  <!-- Terminal Top -->
+  <circle cx="65" cy="55" r="5" fill="#DC2626"/>
+  <circle cx="82" cy="55" r="5" fill="#F59E0B"/>
+  <circle cx="99" cy="55" r="5" fill="#10B981"/>
+  <text x="130" y="60" font-family="monospace" font-size="12" fill="#9DA6A1">atma-cloud-engine: finops-k8s-cluster</text>
+  
+  <!-- Content -->
+  <rect x="65" y="85" width="225" height="110" rx="8" fill="#1A1E1C"/>
+  <text x="80" y="112" font-family="monospace" font-size="11" fill="#D48B38"># Cost Optimization Rate</text>
+  <text x="80" y="145" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" fill="#22C55E">-38.2%</text>
+  <text x="80" y="170" font-family="monospace" font-size="10" fill="#9DA6A1">AWS EC2 Spot Instances Active</text>
+  
+  <rect x="310" y="85" width="225" height="110" rx="8" fill="#1A1E1C"/>
+  <text x="325" y="112" font-family="monospace" font-size="11" fill="#C85A32"># Cluster Health</text>
+  <text x="325" y="145" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="800" fill="#FAF7F2">99.99%</text>
+  <text x="325" y="170" font-family="monospace" font-size="10" fill="#9DA6A1">Zero Downtime Deployments</text>
+  
+  <!-- Pipelines -->
+  <rect x="65" y="215" width="470" height="105" rx="8" fill="#1A1E1C"/>
+  <text x="85" y="242" font-family="monospace" font-size="11" fill="#9DA6A1">$ helm upgrade --install atma-finops ./charts</text>
+  <text x="85" y="266" font-family="monospace" font-size="11" fill="#22C55E">✔ [SUCCESS] Pipeline CI/CD: Release v2.4.1 deployed in 1m 42s</text>
+  <text x="85" y="290" font-family="monospace" font-size="11" fill="#9DA6A1">$ metrics collector stream initialized [24 nodes listening]</text>
+</svg>
